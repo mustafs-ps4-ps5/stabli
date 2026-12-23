@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html manifest="wobkot.manifest">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MUSTAFA PS4 PS5</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<script>
+history.replaceState(null,null,'index.html');var histlength=history.length;history.go(-histlength);
+function DLProgress(e){Percent=(Math.round(e.loaded / e.total * 100));window.msgs.innerHTML="Installing Offline Cache: " + Percent + "%";}
+function DisplayCacheProgress(){window.msgs.innerHTML="Cache Installed Successfully ✔";setTimeout(function(){window.msgs.innerHTML="Now Close And Re-Open Your Browser ...";},1500);}
+window.applicationCache.addEventListener("progress",DLProgress,false);
+window.applicationCache.oncached=function(e){DisplayCacheProgress();};
+window.applicationCache.onupdateready=function(e){DisplayCacheProgress();};
+window.applicationCache.onerror=function(e){window.msgs.innerHTML="Error Installing Cache! - Clear and Re-Open Your Browser ...";};
+</script>
+
+<h1 id="brand">
+    <span class="m1">M</span><span class="m2">U</span><span class="m3">S</span><span class="m4">T</span><span class="m5">A</span><span class="m6">F</span><span class="m7">A</span>
+    <span class="gap"></span>
+    <span class="p1">P</span><span class="p2">S</span><span class="p3">4</span>
+    <span class="gap"></span>
+    <span class="p1">P</span><span class="p2">S</span><span class="p3">5</span>
+</h1>
+
+<hr>
+
+<h1 id="msgs">Starting Cache Installation...</h1>
+
+</body>
+</html>
